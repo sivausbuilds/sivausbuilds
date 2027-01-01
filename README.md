@@ -8,9 +8,9 @@ AI product manager and solo builder. I take real problems, backed by user resear
 
 | Product | Type | What it does | Status | Links |
 |---|---|---|---|---|
-| **Kuralio** | AI, B2B SaaS | People answer survey questions by speaking. Teams get the transcript, tone and themes. | Pre-launch | [Website](https://kuralio.vercel.app) · [Launch film and case study](https://sivadarshanus.vercel.app/work/kuralio) · [LinkedIn](https://www.linkedin.com/company/kuralio/) |
-| **VizhaBook** | B2B SaaS | Bookings, stock, returns and bills for function-rental shops. Works offline, in six languages. | Google Play release in progress | [Website](https://vizhabook.sivaus-builds.workers.dev) · [Launch film](https://sivadarshanus.vercel.app/work/vizhabook-brand) |
-| **Theliv** | AI (RAG), B2B SaaS | Turns a client discovery call into a design brief both sides agree on. | MVP, Round 2 of 3 at VibeCon India | |
+| **Kuralio** | Web app · AI, B2B SaaS | People answer survey questions by speaking. Teams get the transcript, tone and themes. | Pre-launch | [Website](https://kuralio.vercel.app) · [Launch film and case study](https://sivadarshanus.vercel.app/work/kuralio) · [LinkedIn](https://www.linkedin.com/company/kuralio/) |
+| **VizhaBook** | Android app · B2B SaaS | Bookings, stock, returns and bills for function-rental shops. Works offline, in six languages. | Google Play release in progress | [Website](https://vizhabook.sivaus-builds.workers.dev) · [Launch film](https://sivadarshanus.vercel.app/work/vizhabook-brand) |
+| **Theliv** | Web app · AI (RAG), B2B SaaS | Turns a client discovery call into a design brief both sides agree on. | MVP, Round 2 of 3 at VibeCon India | |
 
 The code for these products is private. I'm happy to walk through it on a call.
 
